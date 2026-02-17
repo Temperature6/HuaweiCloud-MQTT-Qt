@@ -17,13 +17,13 @@ MainWindow::MainWindow(QWidget *parent)
 
     hwiot = new HuaweiIOT(
         this,
-        HUAWEI_ACCOUNT,  //华为账号名
-        IAM_ACCOUNT,       //IAM账号名
-        IAM_PASSWORD,   //IAM密码
-        PRODUCT_ID, //产品ID
-        DEVICE_ID,   //设备ID
-        SERVICE_ID, //服务名
-        ENDPOINT //接入点
+        CONF_HUAWEI_ACCOUNT,  //华为账号名
+        CONF_IAM_ACCOUNT,       //IAM账号名
+        CONF_IAM_PASSWORD,   //IAM密码
+        CONF_PRODUCT_ID, //产品ID
+        CONF_DEVICE_ID,   //设备ID
+        CONF_SERVICE_ID, //服务名
+        CONF_ENDPOINT //接入点
         );
 
     refresh_data();
